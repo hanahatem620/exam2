@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/stylesheet.css">
+    <title>yummy</title>
+</head>
+
+<body>
+<!-- <span class="loader"></span> -->
+
+    <!--nav-->
+    <nav>
+        <div class="bg-danger position-fixed min-vh-100 top-0 pt-3 pe-3 " id="blackNav">
+            <div class="nav flex-column nav-pills" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+                <button class="nav-link active" id="v-pills-search-tab" data-bs-toggle="pill"
+                    data-bs-target="#v-pills-search" type="button" role="tab" aria-controls="v-pills-search"
+                    aria-selected="true">search</button>
+                <button class="nav-link" id="v-pills-Categories-tab" data-bs-toggle="pill"
+                    data-bs-target="#v-pills-Categories" type="button" role="tab" aria-controls="v-pills-Categories"
+                    aria-selected="false">Categories</button>
+                <button class="nav-link" id="v-pills-Area-tab" data-bs-toggle="pill" data-bs-target="#v-pills-Area"
+                    type="button" role="tab" aria-controls="v-pills-Area" aria-selected="false">Area</button>
+                <button class="nav-link" id="v-pills-ingrediant-tab" data-bs-toggle="pill"
+                    data-bs-target="#v-pills-ingrediant" type="button" role="tab" aria-controls="v-pills-ingrediant"
+                    aria-selected="false">ingrediant</button>
+                <button class="nav-link" id="v-pills-contact-us-tab" data-bs-toggle="pill"
+                    data-bs-target="#v-pills-contact-us" type="button" role="tab" aria-controls="v-pills-contact-us"
+                    aria-selected="false">contact us</button>
+
+                <div class="nav-link-icon position-absolute bottom-0 text-white ms-2">
+                    <div class="nav-side-icon ">
+                        <a href="#">
+                            <i class="fa-brands fa-facebook text-white"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-twitter text-white"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-solid fa-globe text-white"></i>
+                        </a>
+                    </div>
+
+                    <div class="nav-text">
+                        <p>Copyright Â© 2019 <br> All Rights Reserved.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="sidenNav bg-white position-fixed top-0 p-2 vh-100 d-flex flex-column justify-content-between align-items-center z-3">
+
+            <div class="top-icon">
+                <img src="img/logo (1).png" class="wi-50" alt="logo icon">
+            </div>
+
+            <div class="middle-icon mt-auto mb-auto">
+                <a href="#">
+                    <i class="fa-solid fa-bars text-black fw-bolder fs-1 " id="menuIcon"></i>
+                    <i class="fa-solid fa-x text-black fs-1 fw-bolder d-none" id="exitIcon"></i>
+                </a>
+            </div>
+
+            <div class="bottom-icon d-flex flex-column">
+
+                <a href="#">
+                    <i class="fa-solid fa-globe text-black"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-share-nodes text-black"></i>
+                </a>
+            </div>
+
+        </div>
+    </nav>
+
+    <header>
+
+
+    </header>
+
+
+    <main>
+        <div class="container">
+            <div class="row">
+
+                <div class="tab-content" id="v-pills-tabContent">
+
+                    <div class="tab-pane fade show active" id="v-pills-search" role="tabpanel"
+                        aria-labelledby="v-pills-search-tab" tabindex="0">
+                        <div class="row">
+
+                            <div class="col-md-6">
+                                <label for="exampleDataList" class="form-label"></label>
+                                <input class="form-control byName ms-3" list="datalistOptions"
+                                    placeholder="Search By Name...">
+                            </div>
+
+
+                            <div class="col-md-6">
+                                <label for="exampleDataList" class="form-label"></label>
+                                <input class="form-control byletter ms-3" list="datalistOptions"
+                                    placeholder="Search By First Letter...">
+
+                            </div>
+
+                        </div>
+
+                        <div id="byNameResult" class="row mt-3"> </div>
+                        <div id="byLetterResult" class="row mt-3"></div>
+                    </div>
+
+
+
+                    <div class="tab-pane fade" id="v-pills-Categories" role="tabpanel"
+                        aria-labelledby="v-pills-Categories-tab" tabindex="0">
+
+                        <div class="container">
+
+                            <div class="row" id="categoriesRow">
+                            </div>
+
+                            <div class="row " id="categoryMealsResult">
+
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <div class="tab-pane fade" id="v-pills-Area" role="tabpanel" aria-labelledby="v-pills-Area-tab"
+                        tabindex="0">
+                        <div class="container">
+
+                            <div class="row g-2" id="areaIcons">
+                                <div class="container">
+
+                                </div>
+                            </div>
+                            <div class="row" id="areaMealsResult">
+                                <div class="container">
+
+                                </div>
+                            </div>
+
+
+
+
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="v-pills-ingrediant" role="tabpanel"
+                        aria-labelledby="v-pills-ingrediant-tab" tabindex="0">
+                        <div class="container">
+
+                            <div class="row ingredIcon">
+                                <div class="container">
+
+                                </div>
+                            </div>
+
+                            <div class="row inredResult">
+                                <div class="container">
+
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="v-pills-contact-us" role="tabpanel"
+                        aria-labelledby="v-pills-contact-us-tab" tabindex="0">
+                        <div class="contactUs d-flex justify-content-center align-items-center min-vh-100">
+                            <div class="container">
+                            <div class="row g-3">
+
+
+                                <div class="col-12 col-md-6">
+                                    <input type="text" class="form-control" id="NameInput" placeholder="Enter Your Name">
+
+                                    <div class="alert alert-danger d-none" role="alert">
+                                        name must be 3-15 letter 
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <input type="email" class="form-control " id="emailInput" placeholder="name@example.com">
+
+                                    <div class="alert alert-danger d-none" role="alert">
+                                       Invalid email format
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <input type="tel" class="form-control" id="phoneInput" placeholder="Enter Your Phone Number">
+
+                                    <div class="alert alert-danger d-none" role="alert">
+                                        Enter valid phone number  
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <input type="number" class="form-control" id="ageInput" placeholder="Enter Your Age">
+
+                                    <div class="alert alert-danger d-none" role="alert">
+                                        Enter valid age 
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <input type="password" class="form-control" id="passInput" placeholder="Enter your password">
+
+                                    <div class="alert alert-danger d-none" role="alert">
+                                        Password must be at least 6 chars, letters & numbers. 
+                                    </div>
+                                </div>
+
+                                  <div class="col-12 col-md-6">
+                                    <input type="password" class="form-control" id="rePassInput" placeholder="Repassword">
+
+                                    <div class="alert alert-danger d-none" role="alert">
+                                        password do not match 
+                                    </div>
+                                </div>
+                            </div>
+
+                           <div class="buttonn d-flex justify-content-center mt-3">
+                             <button type="button" class="btn btn-outline-danger formBtn" disabled>submit</button>
+                           </div>
+
+                        </div>
+                        </div>
+
+                    </div>
+
+
+
+
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+
+
+    <div class="mealsContent ">
+        <div class="container">
+             <span class="loader d-none"></span>
+        </div>
+    </div>
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
